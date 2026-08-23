@@ -1,0 +1,18 @@
+# NetHunter ADB Manager - Python dependencies
+# Install with: pip install -r requirements.txt
+
+PySide6>=6.6.0
+
+# Windows toast notifications (pure Python, no cloud/paid service)
+winotify>=1.1.0 ; sys_platform == "win32"
+
+# Windows "Start with Windows" registry helper support (stdlib winreg is used,
+# pywin32 is optional and only needed for advanced tray/notification polish)
+pywin32>=306 ; sys_platform == "win32"
+
+# Packaging
+pyinstaller>=6.3.0
+
+# Testing
+pytest>=7.4.0
+pytest-mock>=3.12.0

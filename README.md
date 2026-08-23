@@ -341,7 +341,7 @@ This application is designed with the following hard rules:
 ### Steps
 
 ```bash
-git clone <this-repo>
+git clone <sikunju/Nethunter--ADB-Wireless-Connect-for-android-devices>
 cd NetHunterADBManager
 python -m venv .venv
 .venv\Scripts\activate        # Windows
